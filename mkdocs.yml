@@ -1,0 +1,5 @@
+site_name: raju123 Docs
+nav:
+  - Home: index.md
+plugins:
+  - techdocs-core
